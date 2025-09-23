@@ -23,3 +23,7 @@ instagram-bot/
 └── logs/                 # Registros del bot
     ├── activity.log      # Log de actividad general
     └── errors.log        # Log de errores
+-----
+para hacer un chatbot
+<img width="518" height="617" alt="Captura de pantalla 2025-09-23 180641" src="https://github.com/user-attachments/assets/573706dd-42e4-4680-9e7a-1534d06a7318" />
+
