@@ -1,26 +1,37 @@
 ## Estructura de carpetas del proyecto
 
 ```{pseudo}
-instagram-bot/
-│── main.py                  # Punto de entrada, inicia Flask y webhook
-│── .env                     # Credenciales (tokens, app secret, verify token)
-│── requirements.txt
+instagram_bot/                # Proyecto Django
+│── manage.py
+│── instagram_bot/            # Configuración del proyecto
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
 │
-├── core/
-│   ├── auth.py              # Manejo de tokens y autenticación con Meta
-│   ├── posts.py             # Publicaciones programadas con Graph API
-│   ├── comments.py          # Manejo de comentarios automáticos
-│   ├── dms.py               # Respuesta automática a mensajes directos
-│   ├── monitor.py           # Monitoreo de métricas (Insights)
-│   ├── utils.py             # Funciones de soporte
-│   └── webhook.py           # Punto de entrada para Webhooks (Flask)
+│── automation/               # App 1: Lógica del bot (automatización con Selenium)
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   ├── tasks.py              # Publicaciones programadas, DM automáticos, comentarios
+│   └── selenium_driver.py    # Configuración Selenium
 │
-├── ai/
-│   └── responder.py         # Generador de respuestas con IA (opcional)
+│── monitoring/               # App 2: Monitoreo y estadísticas de la cuenta
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py             # Guarda actividad, métricas
+│   ├── views.py
+│   ├── urls.py
+│   └── services.py           # Lógica de análisis y métricas
 │
-└── logs/
-    ├── activity.log         # Registro de actividad
-    └── errors.log           # Registro de errores
+│── templates/                # Plantillas HTML si decides hacer panel admin
+│── static/                   # Archivos estáticos (CSS, JS)
+│── requirements.txt          # Dependencias
 
 ```
 ----
