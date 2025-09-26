@@ -17,13 +17,13 @@ Este proyecto es un **bot de Instagram** hecho con **Django** que funciona como 
 ## 📂 Estructura del proyecto
 
 ```plaintext
-instagram_bot/                
+instagram_bot_loomy               
 │── manage.py                 ← Comandos Django
 │── requirements.txt          ← Dependencias
 │── .env                      ← Variables sensibles (tokens, claves)
 │── db.sqlite3                ← Base de datos local
 │
-│── instagram_bot/            ← Configuración global del proyecto
+│── instagram_loomy           ← Configuración global del proyecto
 │   ├── settings.py           ← Configuración (DB, API, apps)
 │   ├── urls.py               ← Rutas principales
 │   ├── asgi.py / wsgi.py     ← Despliegue
@@ -63,7 +63,7 @@ El proyecto sigue la arquitectura de **Django**, separando las responsabilidades
 
 ---
 
-### 2. 📂 `instagram_bot` (configuración del proyecto)
+### 2. 📂 `instagram_loomy` (configuración del proyecto)
 Contiene la configuración global del proyecto Django.
 
 - **`__init__.py`** → Marca la carpeta como un módulo de Python.  
