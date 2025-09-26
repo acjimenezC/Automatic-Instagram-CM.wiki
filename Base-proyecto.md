@@ -1,4 +1,4 @@
-# 📸 Instagram Bot Community Manager
+# 📸 Instagram Bot Loomy Community Manager
 
 Este proyecto es un **bot de Instagram** hecho con **Django** que funciona como **community manager automatizado**, con las siguientes funciones principales:
 
